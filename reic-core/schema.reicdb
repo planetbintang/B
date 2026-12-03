@@ -1,0 +1,24 @@
+{
+  "format": "REICDB/1",
+  "node": "B",
+  "central_registry": "https://planetbintang.github.io/.L/reic-binary-core/registry.reicdb",
+  "records": [
+    {
+      "id": "node-B",
+      "type": "repository-node",
+      "status": "registered-on-file",
+      "capabilities": [
+        "documentation",
+        "binary-manifest",
+        "layer-layout",
+        "routing-metadata"
+      ],
+      "runtime": "static-github-pages"
+    }
+  ],
+  "storage": {
+    "mode": "repository-files",
+    "database_engine": "REICDB-schema",
+    "requires_backend": false
+  }
+}
