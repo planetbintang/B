@@ -1,0 +1,10 @@
+{
+  "format": "AEEA/1",
+  "node": "B",
+  "layers": [
+    "layer-1",
+    "layer-2"
+  ],
+  "layout": "stacked",
+  "source": "node.reic"
+}
