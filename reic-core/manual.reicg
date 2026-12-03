@@ -1,0 +1,11 @@
+# REIC Binary Documentation — Node B
+
+Node **B** merupakan bagian dari jaringan dokumentasi biner PLANETBINTANG.
+
+- Pusat registri: https://planetbintang.github.io/.L/reic-binary-core/registry.reicdb
+- Entry point: index.html
+- Manifest: node.reic
+- Skema data: schema.reicdb
+- Runtime descriptor: runtime.reicjs
+
+File ekstensi khusus disimpan sebagai dokumen teks/konfigurasi. Halaman HTML menampilkan isi file dan memeriksa keterjangkauan registri pusat. Status registrasi file tidak berarti backend fisik atau layanan API telah aktif.
