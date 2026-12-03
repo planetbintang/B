@@ -1,0 +1,5 @@
+export const REIC_NODE = "B";
+export const CENTRAL_REGISTRY = "https://planetbintang.github.io/.L/reic-binary-core/registry.reicdb";
+export const EXTENSIONS = ["node.reic","theme.reicss","runtime.reicjs","schema.reicdb","manual.reicg","layers.aeea","top-left.ae","bottom-right.ea","layer-order.ieje","routes.nz"];
+export const PROTOCOL = "static-registry-v1";
+export function describe(){return {node:REIC_NODE,central:CENTRAL_REGISTRY,extensions:EXTENSIONS,protocol:PROTOCOL};}
